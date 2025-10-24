@@ -1,0 +1,51 @@
+h1 {
+  color: #b30000;
+  text-align: center;
+}
+
+h2 {
+  font-weight: normal;
+  text-align: justify;
+  margin: 20px 100px;
+}
+
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  
+}
+
+a {
+  display: block;        /* this makes centering work properly */
+  text-align: center;    /* centers the link text */
+  color: #0077cc;        /* link color */
+  font-weight: bold;     /* makes it bold */
+ 
+}
+
+a:hover {
+  color: #ff6600;        /* changes color when you hover */
+  text-decoration: underline;
+
+.heading {
+ text-align: center;
+  color: #0077cc;
+  font-weight: bold;
+}
+.contect{
+  
+  text-align: center;
+ font-weight: bold;
+ 
+}
+
+
+
+
+
+ 
+body {
+  background-color: yellow;
+}
